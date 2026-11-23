@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated Email</title>
+</head>
+
+<body style="
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+">
+
+    <!-- Main Email Container -->
+    <table
+        role="presentation"
+        width="100%"
+        cellspacing="0"
+        cellpadding="0"
+        border="0"
+        style="background-color: #f4f4f4;"
+    >
+        <tr>
+            <td align="center">
+
+                <table
+                    role="presentation"
+                    width="600"
+                    cellspacing="0"
+                    cellpadding="0"
+                    border="0"
+                    style="
+                        max-width: 600px;
+                        width: 100%;
+                        background-color: #ffffff;
+                        border-radius: 8px;
+                        overflow: hidden;
+                    "
+                >
+
+                    <!-- Email Header -->
+                    <tr>
+                        <td
+                            style="
+                                background-color: #1e3a8a;
+                                padding: 25px;
+                                color: #ffffff;
+                                border-bottom: 5px solid #0f172a;
+                            "
+                        >
+
+                            <table
+                                role="presentation"
+                                cellspacing="0"
+                                cellpadding="0"
+                                border="0"
+                                align="center"
+                            >
+                                <tr>
+
+                                    <!-- Company Logo -->
+                                    <td
+                                        valign="middle"
+                                        style="padding-right: 14px;"
+                                    >
+                                        <img
+                                            src="cid:company_logo"
+                                            alt="{{company_name}} Logo"
+                                            width="48"
+                                            style="
+                                                display: block;
+                                                width: 48px;
+                                                height: auto;
+                                                border: 0;
+                                                border-radius: 8px;
+                                            "
+                                        >
+                                    </td>
+
+                                    <!-- Company Information -->
+                                    <td
+                                        valign="middle"
+                                        style="text-align: left;"
+                                    >
+
+                                        <h1 style="
+                                            margin: 0;
+                                            font-size: 24px;
+                                            font-weight: 700;
+                                            letter-spacing: 0.5px;
+                                            line-height: 1.2;
+                                            color: #ffffff;
+                                        ">
+                                            {{company_name}}
+                                        </h1>
+
+                                        <p style="
+                                            margin: 4px 0 0 0;
+                                            font-size: 13px;
+                                            color: #ffffff;
+                                        ">
+                                            Automated Email Notification
+                                        </p>
+
+                                    </td>
+
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+
+                    <!-- Email Body -->
+                    <tr>
+                        <td style="
+                            padding: 40px 30px;
+                            color: #333333;
+                            line-height: 1.6;
+                        ">
+
+                            <h2 style="
+                                margin-top: 0;
+                                color: #1e3a8a;
+                                font-size: 20px;
+                            ">
+                                Hello, {{recipient_name}}!
+                            </h2>
+
+                            <p style="margin-bottom: 20px;">
+                                {{message}}
+                            </p>
+
+                            <p style="margin-bottom: 25px;">
+                                Thank you for your attention.
+                            </p>
+
+                            <p style="margin: 0;">
+                                Best regards,
+                            </p>
+
+                            <strong style="
+                                font-size: 16px;
+                                color: #1e3a8a;
+                            ">
+                                {{sender_name}}
+                            </strong>
+
+                        </td>
+                    </tr>
+
+
+                    <!-- Email Footer -->
+                    <tr>
+                        <td style="
+                            background-color: #f1f5f9;
+                            padding: 20px;
+                            text-align: center;
+                            font-size: 13px;
+                            color: #555555;
+                            border-top: 1px solid #e2e8f0;
+                        ">
+
+                            <p style="
+                                margin: 0 0 5px 0;
+                                font-weight: bold;
+                            ">
+                                {{company_name}}
+                            </p>
+
+                            <p style="margin: 0 0 5px 0;">
+                                Phone: {{phone}}
+                            </p>
+
+                            <p style="margin: 0 0 10px 0;">
+                                Email: {{company_email}}
+                            </p>
+
+                            <p style="
+                                margin: 0;
+                                font-size: 12px;
+                                color: #888888;
+                            ">
+                                &copy; 2026 {{company_name}}.
+                                All rights reserved.
+                            </p>
+
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
